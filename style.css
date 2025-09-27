@@ -1,0 +1,171 @@
+body {
+ margin: 0;
+ font-family: 'Open Sans', sans-serif;
+ background-color: #fff8f0;
+ color: #333;
+}
+ 
+h1, h2, h3 {
+ font-family: 'Pacifico', cursive;
+ color: #d94f4f;
+}
+ 
+a {
+ text-decoration: none;
+ color: #d94f4f;
+ font-weight: 600;
+}
+ 
+header {
+ background-color: #fff0e6;
+ padding: 20px 40px;
+ box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+ position: sticky;
+ top: 0;
+ z-index: 1000;
+ display: flex;
+ justify-content: space-between;
+ align-items: center;
+}
+ 
+nav ul {
+ list-style: none;
+ display: flex;
+ gap: 20px;
+}
+ 
+nav ul li a:hover {
+ color: #ff7f50;
+}
+ 
+/* Hero */
+#hero {
+ background: url("https://source.unsplash.com/1600x900/?restaurant,food") center/cover no-repeat;
+ text-align: center;
+ padding: 120px 20px;
+ color: white;
+ position: relative;
+}
+ 
+#hero::after {
+ content: "";
+ position: absolute;
+ top:0; left:0; right:0; bottom:0;
+ background: rgba(0,0,0,0.4);
+}
+ 
+#hero .hero-content {
+ position: relative;
+ z-index: 1;
+}
+ 
+#hero h2 {
+ font-size: 3em;
+ margin-bottom: 15px;
+}
+ 
+#hero p {
+ font-size: 1.5em;
+ margin-bottom: 25px;
+}
+ 
+.btn {
+ background: #d94f4f;
+ color: #fff;
+ padding: 12px 30px;
+ border-radius: 30px;
+ font-weight: 600;
+ transition: background 0.3s ease;
+}
+ 
+.btn:hover {
+ background: #ff7f50;
+}
+ 
+/* Sections */
+section {
+ padding: 80px 40px;
+ max-width: 1200px;
+ margin: auto;
+ text-align: center;
+}
+ 
+/* Menu */
+.menu-grid {
+ display: grid;
+ grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+ gap: 30px;
+ margin-top: 40px;
+}
+ 
+.menu-item {
+ background: white;
+ border-radius: 12px;
+ overflow: hidden;
+ box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+ transition: transform 0.3s;
+}
+ 
+.menu-item img {
+ width: 100%;
+ height: 200px;
+ object-fit: cover;
+}
+ 
+.menu-item:hover {
+ transform: translateY(-8px);
+}
+ 
+/* Gallery */
+.gallery-grid {
+ display: grid;
+ grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+ gap: 15px;
+ margin-top: 40px;
+}
+ 
+.gallery-grid img {
+ width: 100%;
+ border-radius: 10px;
+ box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+ transition: transform 0.3s;
+}
+ 
+.gallery-grid img:hover {
+ transform: scale(1.05);
+}
+ 
+/* About & Contact */
+#about, #contact {
+ background-color: #fffaf0;
+ border-radius: 12px;
+ padding: 40px;
+ box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+ margin-top: 40px;
+}
+ 
+/* Footer */
+footer {
+ background-color: #d94f4f;
+ color: white;
+ text-align: center;
+ padding: 25px;
+ font-size: 0.95em;
+ margin-top: 40px;
+}
+ 
+/* Responsive */
+@media (max-width: 768px) {
+ header {
+   flex-direction: column;
+   gap: 10px;
+ }
+ 
+ #hero h2 {
+   font-size: 2em;
+ }
+ 
+ section {
+   padding: 50px 20px;
+ }
+}
